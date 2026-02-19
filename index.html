@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Dev Sandbox</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="container">
+        <header>
+            <div class="logo">CORE<span>.DEV</span></div>
+            <p>Kategoriyani tanlang, kodni oling va sinab ko'ring!</p>
+        </header>
+
+        <div class="categories">
+            <button class="filter-btn active" onclick="filterBy('all')">Hammasi</button>
+            <button class="filter-btn" onclick="filterBy('web')">HTML/CSS</button>
+            <button class="filter-btn" onclick="filterBy('python')">Python</button>
+            <button class="filter-btn" onclick="filterBy('cpp')">C++/C#</button>
+            <button class="filter-btn" onclick="filterBy('java')">Java</button>
+        </div>
+
+        <div id="emoji-grid" class="emoji-grid"></div>
+
+        <section class="playground" id="sandbox">
+            <h3>🧪 Code Sandbox</h3>
+            <div class="sandbox-container">
+                <textarea id="code-input" placeholder="Kod bu yerga tushadi..."></textarea>
+                <div class="output-box">
+                    <div class="output-header">Natija:</div>
+                    <div id="output-display">Kodni ishga tushirish uchun 'Run' tugmasini bosing...</div>
+                </div>
+            </div>
+            <div class="sandbox-controls">
+                <button class="run-btn" onclick="runCode()">▶ Run Code</button>
+                <button class="clear-btn" onclick="clearSandbox()">Tozalash</button>
+            </div>
+        </section>
+    </div>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <div class="code-wrapper">
+                <pre><code id="modal-code"></code></pre>
+            </div>
+            <button class="copy-btn" onclick="sendToSandbox()">Sandboxga o'tkazish</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

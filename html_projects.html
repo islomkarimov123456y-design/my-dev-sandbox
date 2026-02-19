@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lab | Interactive</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="gradient-bg"><div class="g1" style="background: #00f2fe;"></div></div>
+    <div class="overlay"></div>
+
+    <div class="container">
+        <nav>
+            <a href="index.html" class="secondary-btn" style="padding: 10px 20px;">← ORQAGA</a>
+            <div class="logo">HTML<span>.LAB</span></div>
+        </nav>
+
+        <header class="hero-content">
+            <h1>FRONTEND DUNYOSI</h1>
+            <p class="description">Har bir emoji ostida bitta kreativ HTML/CSS loyihasi kodi yashiringan. Emojilarni tutib ko'ring!</p>
+        </header>
+    </div>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">Loyiha</h2>
+            <div class="code-wrapper">
+                <pre><code id="modal-code"></code></pre>
+            </div>
+            <button class="primary-btn" onclick="copyCode()">Kodni nusxalash</button>
+        </div>
+    </div>
+
+    <div id="emoji-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
+

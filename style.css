@@ -1,0 +1,39 @@
+:root { --bg: #0d1117; --accent: #58a6ff; --card: #161b22; --success: #238636; }
+* { margin: 0; padding: 0; box-sizing: border-box; cursor: none; }
+body { background: var(--bg); color: #c9d1d9; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+header { text-align: center; margin-bottom: 30px; }
+.logo { font-size: 1.8rem; font-weight: 900; }
+.logo span { color: var(--accent); }
+
+/* Kategoriya */
+.categories { display: flex; justify-content: center; gap: 10px; margin-bottom: 25px; flex-wrap: wrap; }
+.filter-btn { 
+    background: var(--card); border: 1px solid #30363d; color: #8b949e; 
+    padding: 8px 18px; border-radius: 20px; cursor: pointer; transition: 0.3s;
+}
+.filter-btn.active { background: var(--accent); color: #fff; }
+
+/* Emoji Grid */
+.emoji-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 12px; margin-bottom: 40px; }
+.emoji-card { background: var(--card); padding: 20px; border-radius: 12px; font-size: 1.8rem; text-align: center; border: 1px solid #30363d; cursor: pointer; transition: 0.2s; }
+.emoji-card:hover { border-color: var(--accent); transform: scale(1.1); }
+
+/* Sandbox UI */
+
+.playground { background: #010409; padding: 20px; border-radius: 15px; border: 1px solid #30363d; }
+.sandbox-container { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+textarea { 
+    background: #0d1117; color: #4ade80; font-family: 'Fira Code', monospace; 
+    padding: 15px; border-radius: 8px; border: 1px solid #30363d; height: 250px; resize: none; font-size: 14px;
+}
+.output-box { background: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 15px; height: 250px; overflow-y: auto; }
+.run-btn { background: var(--success); color: white; border: none; padding: 10px 20px; border-radius: 5px; font-weight: bold; cursor: pointer; margin-top: 10px; }
+
+.modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 1000; align-items: center; justify-content: center; padding: 20px; }
+.modal-content { background: #111; padding: 25px; border-radius: 15px; width: 100%; max-width: 700px; border: 1px solid var(--accent); }
+.cursor { width: 10px; height: 10px; background: #fff; position: fixed; border-radius: 50%; pointer-events: none; z-index: 9999; mix-blend-mode: difference; }
+
+@media (max-width: 768px) { .sandbox-container { grid-template-columns: 1fr; } }
+
